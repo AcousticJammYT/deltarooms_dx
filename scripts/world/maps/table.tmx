@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="13" height="10" tilewidth="40" tileheight="40" infinite="0" nextlayerid="8" nextobjectid="18">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="13" height="10" tilewidth="40" tileheight="40" infinite="0" nextlayerid="8" nextobjectid="20">
  <editorsettings>
   <export target="table.lua" format="lua"/>
  </editorsettings>
@@ -33,6 +33,12 @@
    <point/>
   </object>
   <object id="17" name="table" x="240" y="160">
+   <point/>
+  </object>
+  <object id="18" name="stick" x="280" y="240">
+   <point/>
+  </object>
+  <object id="19" name="stick" x="120" y="280">
    <point/>
   </object>
  </objectgroup>

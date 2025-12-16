@@ -1,7 +1,7 @@
 return {
   version = "1.10",
   luaversion = "5.1",
-  tiledversion = "1.10.2",
+  tiledversion = "1.11.2",
   class = "",
   orientation = "orthogonal",
   renderorder = "right-down",
@@ -10,7 +10,7 @@ return {
   tilewidth = 40,
   tileheight = 40,
   nextlayerid = 8,
-  nextobjectid = 31,
+  nextobjectid = 32,
   properties = {
     ["light"] = true
   },
@@ -18,8 +18,7 @@ return {
     {
       name = "office",
       firstgid = 1,
-      filename = "../tilesets/office.tsx",
-      exportfilename = "../tilesets/office.lua"
+      filename = "../tilesets/office.tsx"
     }
   },
   layers = {
@@ -403,6 +402,19 @@ return {
             ["blue"] = true,
             ["dir"] = "up"
           }
+        },
+        {
+          id = 31,
+          name = "stick",
+          type = "",
+          shape = "point",
+          x = 240,
+          y = 240,
+          width = 0,
+          height = 0,
+          rotation = 0,
+          visible = true,
+          properties = {}
         }
       }
     },

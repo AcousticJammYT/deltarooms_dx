@@ -10,7 +10,7 @@ return {
   tilewidth = 40,
   tileheight = 40,
   nextlayerid = 8,
-  nextobjectid = 11,
+  nextobjectid = 13,
   properties = {
     ["light"] = true
   },
@@ -18,8 +18,7 @@ return {
     {
       name = "office",
       firstgid = 1,
-      filename = "../tilesets/office.tsx",
-      exportfilename = "../tilesets/office.lua"
+      filename = "../tilesets/office.tsx"
     }
   },
   layers = {

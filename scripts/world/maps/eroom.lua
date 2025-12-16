@@ -10,7 +10,7 @@ return {
   tilewidth = 40,
   tileheight = 40,
   nextlayerid = 8,
-  nextobjectid = 23,
+  nextobjectid = 26,
   properties = {
     ["light"] = true
   },
@@ -186,6 +186,47 @@ return {
           visible = true,
           properties = {
             ["dir"] = "down"
+          }
+        },
+        {
+          id = 23,
+          name = "stick",
+          type = "",
+          shape = "point",
+          x = 360,
+          y = 240,
+          width = 0,
+          height = 0,
+          rotation = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          id = 24,
+          name = "stick",
+          type = "",
+          shape = "point",
+          x = 400,
+          y = 320,
+          width = 0,
+          height = 0,
+          rotation = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          id = 25,
+          name = "watcher",
+          type = "",
+          shape = "point",
+          x = 480,
+          y = 360,
+          width = 0,
+          height = 0,
+          rotation = 0,
+          visible = true,
+          properties = {
+            ["chance"] = 0.25
           }
         }
       }

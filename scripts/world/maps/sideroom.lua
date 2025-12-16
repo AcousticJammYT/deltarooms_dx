@@ -1,7 +1,7 @@
 return {
   version = "1.10",
   luaversion = "5.1",
-  tiledversion = "1.10.2",
+  tiledversion = "1.11.2",
   class = "",
   orientation = "orthogonal",
   renderorder = "right-down",
@@ -10,7 +10,7 @@ return {
   tilewidth = 40,
   tileheight = 40,
   nextlayerid = 8,
-  nextobjectid = 47,
+  nextobjectid = 49,
   properties = {
     ["light"] = true
   },
@@ -265,6 +265,32 @@ return {
           properties = {
             ["chance"] = 0.5
           }
+        },
+        {
+          id = 47,
+          name = "stick",
+          type = "",
+          shape = "point",
+          x = 360,
+          y = 240,
+          width = 0,
+          height = 0,
+          rotation = 0,
+          visible = true,
+          properties = {}
+        },
+        {
+          id = 48,
+          name = "stick",
+          type = "",
+          shape = "point",
+          x = 200,
+          y = 360,
+          width = 0,
+          height = 0,
+          rotation = 0,
+          visible = true,
+          properties = {}
         }
       }
     },

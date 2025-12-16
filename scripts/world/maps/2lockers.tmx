@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="13" height="10" tilewidth="40" tileheight="40" infinite="0" nextlayerid="8" nextobjectid="17">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="13" height="10" tilewidth="40" tileheight="40" infinite="0" nextlayerid="8" nextobjectid="19">
  <editorsettings>
   <export target="2lockers.lua" format="lua"/>
  </editorsettings>
@@ -48,6 +48,12 @@
    <properties>
     <property name="chance" type="float" value="0.5"/>
    </properties>
+   <point/>
+  </object>
+  <object id="17" name="stick" x="280" y="280">
+   <point/>
+  </object>
+  <object id="18" name="stick" x="160" y="200">
    <point/>
   </object>
  </objectgroup>

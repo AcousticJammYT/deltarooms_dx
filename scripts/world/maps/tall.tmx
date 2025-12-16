@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="13" height="19" tilewidth="40" tileheight="40" infinite="0" nextlayerid="8" nextobjectid="32">
+ <editorsettings>
+  <export target="tall.lua" format="lua"/>
+ </editorsettings>
+ <properties>
+  <property name="light" type="bool" value="true"/>
+ </properties>
+ <tileset firstgid="1" source="../tilesets/office.tsx"/>
+ <layer id="1" name="tiles" width="13" height="19">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,2,1,2,1,0,0,2,1,2,1,0,0,
+0,3,4,3,4,0,0,3,4,3,4,0,0,
+0,5,6,5,6,0,0,5,6,5,6,2,0,
+0,6,5,6,5,0,0,6,5,6,5,3,0,
+0,5,6,5,6,0,0,5,6,5,6,5,0,
+0,6,5,6,5,0,0,6,5,6,5,6,0,
+0,5,6,5,6,0,0,5,6,5,6,0,0,
+0,6,5,6,5,0,0,6,5,6,5,0,0,
+0,5,5,5,5,0,0,5,5,5,5,0,0,
+0,5,5,5,5,0,0,5,5,5,5,0,0,
+0,5,6,5,6,1,1,5,6,5,6,0,0,
+0,6,5,6,5,1,1,6,5,6,5,0,0,
+0,5,6,5,6,5,6,5,6,5,6,0,0,
+0,6,5,6,5,6,5,6,5,6,5,0,0,
+0,5,6,5,6,5,6,5,6,5,6,0,0,
+0,6,5,6,5,6,5,6,5,6,5,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="5" name="collision">
+  <object id="3" x="440" y="120" width="40" height="80"/>
+  <object id="4" x="440" y="280" width="40" height="80"/>
+  <object id="5" x="40" y="680" width="400" height="40"/>
+  <object id="7" x="40" y="80" width="400" height="40"/>
+  <object id="14" x="440" y="360" width="40" height="320"/>
+  <object id="13" x="0" y="360" width="40" height="320"/>
+  <object id="15" x="200" y="120" width="80" height="400"/>
+ </objectgroup>
+ <objectgroup id="6" name="objects">
+  <object id="8" name="door" x="480" y="200" width="40" height="80"/>
+  <object id="11" name="locker" x="160" y="120" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="down"/>
+   </properties>
+  </object>
+  <object id="12" name="locker" x="280" y="120" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="down"/>
+   </properties>
+  </object>
+  <object id="16" name="locker" x="80" y="640" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="up"/>
+   </properties>
+  </object>
+  <object id="17" name="locker" x="360" y="640" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="up"/>
+   </properties>
+  </object>
+  <object id="18" name="locker" x="240" y="640" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="up"/>
+   </properties>
+  </object>
+  <object id="19" name="locker" x="280" y="640" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="up"/>
+   </properties>
+  </object>
+  <object id="20" name="locker" x="200" y="640" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="up"/>
+   </properties>
+  </object>
+  <object id="21" name="locker" x="160" y="640" width="40" height="40">
+   <properties>
+    <property name="blue" type="bool" value="true"/>
+    <property name="dir" value="up"/>
+   </properties>
+  </object>
+  <object id="22" name="table" x="240" y="560">
+   <properties>
+    <property name="chance" type="float" value="0.5"/>
+    <property name="long" type="bool" value="true"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="23" name="battery" x="80" y="280">
+   <point/>
+  </object>
+  <object id="24" name="battery" x="160" y="480">
+   <point/>
+  </object>
+  <object id="25" name="battery" x="360" y="400">
+   <point/>
+  </object>
+  <object id="26" name="battery" x="400" y="200">
+   <point/>
+  </object>
+  <object id="27" name="stick" x="120" y="360">
+   <point/>
+  </object>
+  <object id="28" name="stick" x="80" y="480">
+   <point/>
+  </object>
+  <object id="29" name="stick" x="160" y="600">
+   <point/>
+  </object>
+  <object id="30" name="stick" x="360" y="520">
+   <point/>
+  </object>
+  <object id="31" name="stick" x="320" y="280">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="markers"/>
+</map>

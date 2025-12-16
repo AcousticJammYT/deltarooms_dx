@@ -3,7 +3,7 @@ local e, super = Class(Event)
 function e:init(data)
     super.init(self, data)
 	
-	if math.random() < (Mod.room-Mod.last_battery)/1000 then
+	if math.random() < (Mod.room-Mod.last_battery)/750 then
 		self:setSprite("world/battery")
 		Mod.last_battery = Mod.room
 		self.exists = true
